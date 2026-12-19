@@ -17,28 +17,23 @@ footer {
     margin-top: auto;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    padding: 20px;
+    padding: 2rem;
     gap: 2rem;
     background-color: hsl(359, 100%, 14%);
     color: white;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px;
-    place-items: center;
+    align-items: start;
 }
-.brand-col {
-    position: relative;
+.site-footer h3 {
+    margin: 0 0 12px;
 }
+
 .brand-col img {
     width: 56px;
     height: 56px;
     border-radius: 50%;
-}
-.brand-col h3 {
-    position: absolute;
-    top: -1px;
-    left: 70px;
-    font-weight: bold;
-    /* font-size: 10px; */
+    object-fit: cover;
 }
 .quick-links h3 {
     font-weight: bold;
@@ -47,6 +42,8 @@ footer {
 .quick-links ul li {
     list-style: none;
     /* align-items: left; */
+    margin: 0;
+    padding: 0;
 }
 .quick-links ul li a {
     color: white;
@@ -74,4 +71,37 @@ footer {
         grid-template-columns: 1fr;
         place-items:initial;
     }
+}
+.icons {
+    display: flex;
+    gap: 20px;
+}
+.icons a {
+    color: white;
+    font-size: 1.6rem;
+}
+.icons a:hover {
+    color: #f0abfc;
+}
+.contact i {
+    margin-right: 10px;
+    width: 18px;
+}
+.copyright {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    font-size: 0.9rem;
+}
+.quick-links ul {
+  padding: 0;
+  margin: 0;
+}
+.logo {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 12px;
 }
